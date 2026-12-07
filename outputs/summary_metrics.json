@@ -1,0 +1,27 @@
+{
+  "return_rows": 7518,
+  "pfe_metrics": {
+    "baseline_peak_gross_pfe_95_usd": 742309.4778078742,
+    "baseline_peak_netted_pfe_95_usd": 686701.5404393891,
+    "baseline_peak_netting_reduction_pct": 7.49120670433871,
+    "stressed_peak_gross_pfe_95_usd": 906929.7006337028,
+    "stressed_peak_netted_pfe_95_usd": 808439.7821896586,
+    "stressed_peak_netting_reduction_pct": 10.859708131206412,
+    "n_scenarios": 2000.0
+  },
+  "var_metrics": {
+    "backtest_days": 220.0,
+    "normal_breaches": 7.0,
+    "normal_breach_rate_pct": 3.1818181818181817,
+    "normal_kupiec_lr_uc": 6.710909961375272,
+    "normal_kupiec_pvalue": 0.00958248144529339,
+    "student_t_breaches": 3.0,
+    "student_t_breach_rate_pct": 1.3636363636363635,
+    "student_t_kupiec_lr_uc": 0.2638716498771885,
+    "student_t_kupiec_pvalue": 0.6074726692346755,
+    "avg_var_99_normal_usd": 35714.405891579976,
+    "avg_es_99_normal_usd": 41416.95497841707,
+    "avg_var_99_t_usd": 40428.280609761314,
+    "avg_es_99_t_usd": 54604.000688120585
+  }
+}

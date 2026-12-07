@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.csv
+data/*.parquet
+data/*.duckdb
+data/*.db
+outputs/*.png
+outputs/*.csv
+.DS_Store
+Thumbs.db
